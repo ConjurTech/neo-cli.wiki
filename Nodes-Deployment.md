@@ -1,5 +1,5 @@
 ## Install .Net Core:
-[https://www.microsoft.com/net/download/linux-package-manager/ubuntu16-04/runtime-2.0.8] (https://www.microsoft.com/net/download/linux-package-manager/ubuntu16-04/runtime-2.0.8)
+[https://www.microsoft.com/net/download/linux-package-manager/ubuntu16-04/runtime-2.0.8](https://www.microsoft.com/net/download/linux-package-manager/ubuntu16-04/runtime-2.0.8)
 
 ## Install the LevelDB and SQLite3 dev packages:
 `sudo apt-get install libleveldb-dev sqlite3 libsqlite3-dev libunwind8-dev`
@@ -25,4 +25,5 @@
 ## Start neo-cli
 `sudo supervisorctl start neo-cli`
 
-## Update [https://github.com/CityOfZion/neo-mon](https://github.com/CityOfZion/neo-mon)
+## Update neo monitor
+[https://github.com/CityOfZion/neo-mon](https://github.com/CityOfZion/neo-mon)
