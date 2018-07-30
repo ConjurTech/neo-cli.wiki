@@ -12,7 +12,7 @@
 ## Download neo-cli and unzip to /opt
 `sudo wget https://github.com/neo-project/neo-cli/releases/download/v2.7.4/neo-cli-linux-x64.zip`
 
-`sudo unzip neo-cli-ubuntu.16.04-x64.zip.1 -d /opt/`
+`sudo unzip neo-cli-linux-x64.zip -d /opt/`
 
 ## Configure `config.json` to use Chain
 
